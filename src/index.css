@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Caveat:wght@400;700&family=Fredoka:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-poppins: "Poppins", sans-serif;
+  --font-caveat: "Caveat", cursive;
+  --font-fredoka: "Fredoka", sans-serif;
+  
+  --color-brand-primary: #438870;
+  --color-brand-lime: #D4E672;
+  --color-brand-orange: #FFAA52;
+  --color-brand-light: #F1F0E8;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-light text-[#1A1A1A] antialiased overflow-x-hidden font-fredoka;
+  }
+}
+
+.serif {
+  font-family: var(--font-poppins);
+}
+
+.script {
+  font-family: var(--font-caveat);
+}
+
+.rounded {
+  font-family: var(--font-fredoka);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FDFCF8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #E5E1D8;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D1CEC4;
+}
